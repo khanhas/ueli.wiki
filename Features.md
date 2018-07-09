@@ -1,9 +1,11 @@
-## Features
+**Outline:**
+- [Run mode](https://github.com/khanhas/ueli/wiki/Features/_edit#run-mode)
+- [Online mode](https://github.com/khanhas/ueli/wiki/Features/_edit#online-mode)
+- [Windows mode](https://github.com/khanhas/ueli/wiki/Features/_edit#windows-mode)
+
+## Run mode (Default hotkey: `Alt + Space`)
 
 ### Program search
-
-![Feature Program search](img/doc/features/ueli-feature-program-search.png)
-[![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fkhanhas%2Fueli.svg?type=shield)](https://app.fossa.io/projects/git%2Bgithub.com%2Fkhanhas%2Fueli?ref=badge_shield)
 
 * You can search for installed programs
 * Use the arrow keys to scroll up and down
@@ -11,21 +13,15 @@
 
 ### Files and folder search
 
-![Feature home folder](img/doc/features/ueli-feature-home-folder.png)
-
 * You can search files and folders in your home folder
 * Press Enter to open the selected file/folder
 
 ### Open URLs with your default web browser
 
-![Feature URL](img/doc/features/ueli-feature-url.png)
-
 * Type in a URL
 * Press enter to open the URL with your default web browser
 
 ### Web search engines
-
-![Feature web search engines](img/doc/features/ueli-feature-web-search.png)
 
 * You can [customize](#customization) web search engines like this:
 
@@ -53,9 +49,7 @@ Default web search engines:
 |`w`|[Wikipedia](https://wikipedia.org)|
 |`yt`|[YouTube](https://youtube.com)|
 
-### Execute commandline tools
-
-![Feature commandline](img/doc/features/ueli-feature-commandline.png)
+### Execute commandline tool
 
 * Start a commandline tool with the `>` prefix
     * Example: `>ipconfig /all`
@@ -65,16 +59,12 @@ Default web search engines:
 
 ### Browse file system
 
-![Feature file browser](img/doc/features/ueli-feature-file-browser.png)
-
 * You can browse your file system by typing in a filepath
     * Example: `C:\Users` or `/Applications`
 * Press `Enter` to open the file or folder
 * Press `Tab` for autocompletion
 
 ### Calculator
-
-![Feature calculator](img/doc/features/ueli-feature-calculator.png)
 
 * Calculate simple math, matrix, symbolic function, convert unit and a lot more.
    * Example: 
@@ -83,8 +73,6 @@ Default web search engines:
       * `a = [1, 2, 3]; a * 2`
 
 ### Custom commands
-
-![Feature custom commands](img/doc/features/ueli-feature-custom-commands.png)
 
 * You can [customize](#customization) custom commands to
     * Start command line tools
@@ -108,3 +96,31 @@ Default web search engines:
     },
 ]
 ```
+
+## Online mode (Default hotkey: `Alt + S`)
+
+### Search Spotify
+**Prefix:** `s!`
+
+Requires [Spicetify >= 1.7](https://github.com/khanhas/Spicetify/releases) to inject WebNowPlaying extension.
+On default, Spotify just returns track result, prefix query one of these: 
+- `artist!`
+- `album!`
+- `playlist!`
+- `podcast!`
+- `show!`  
+to get other kinds of result.
+
+![image](https://user-images.githubusercontent.com/26436809/41621146-0b1e2e8c-7436-11e8-8b5b-d3d80cfbc804.png)
+![image](https://user-images.githubusercontent.com/26436809/41621168-22612220-7436-11e8-820d-5315561382ba.png)
+![image](https://user-images.githubusercontent.com/26436809/41621186-320b8616-7436-11e8-9a20-dc4d49cbf81c.png)
+
+### Search Youtube
+**Prefix:** `y!`
+
+![image](https://user-images.githubusercontent.com/26436809/41621221-4b4c907a-7436-11e8-8b91-e3a16459ecc9.png)
+
+## Windows mode (Default hotkey: `Alt + D`)
+Search and open running applications. 
+
+![image](https://i.imgur.com/anqktCq.png)
